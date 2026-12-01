@@ -18,7 +18,7 @@ entries:
     authors: W. Castryck, J. K. Eriksen, R. Invernizzi, F. Vercauteren
     pdf: 2603_pip.pdf
     eprint: "2026/454"
-    journal: ANTS 2026
+    journal: ANTS 2026 and Research in Number Theory
     code: https://github.com/KULeuven-COSIC/PIP
 
   - title: Leveled Isogeny Problems with Hints
