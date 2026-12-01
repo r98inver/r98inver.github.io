@@ -2,7 +2,7 @@ entries:
   - title: Isogeny-based Signatures with Randomizable Keys
     authors: A. Basso, G. Borin, M. Corte-Real Santos, P. Dartois, R. Invernizzi, L. Maino, R. Pedersen, M. Seck
     eprint: "2026/1169"
-    journal: PKC 2026
+    journal: PKC 2027
     code: https://github.com/giacomoborin/isogeny_swrk
 
   - title: A Simple and Unified Approach for Proving Knowledge of Isogenies between Abelian Varieties
