@@ -1,5 +1,7 @@
 entries:
+  - title: SQIsign v3
+    description: Spec compliant implementation of Round 3 SQIsign in Sage
+    github: https://github.com/SQISign/sqisign-nist3-sagemath
   - title: SQIsign - PRISM v2
-    authors: M. Corte-Real Santos, R. Invernizzi
     description: An unofficial but almost Roud 2 spec-compliant implementation of SQIsign and PRISM in Sage
     github: https://github.com/KULeuven-COSIC/sqisign_prism_v2

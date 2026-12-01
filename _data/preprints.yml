@@ -1,6 +1,4 @@
 entries:
-  - title: Isogeny-based Signatures with Randomizable Keys
-    authors: A. Basso, G. Borin, M. Corte-Real Santos, P. Dartois, R. Invernizzi, L. Maino, R. Pedersen, M. Seck
-    pdf: 2606_prismswrk.pdf
-    eprint: "2026/1169"
-    code: https://github.com/giacomoborin/isogeny_swrk
+  - title: Cryptanalysis of Higher-Dimensional Module Actions via Twisting and Genus Theory
+    authors: J. K. Eriksen, R. Invernizzi, A. Sferlazza, P. Tasbihgou, F. Vercauteren
+    eprint: "2026/3096"
