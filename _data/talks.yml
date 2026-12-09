@@ -1,4 +1,18 @@
 entries:
+  - title: Proving knowledge of isogenies&colon; a unified approach
+    venue: Asiacrypt
+    date: 10 Dec 2026
+    city: Hong Kong
+    country: Hong Kong
+    slides: 2612_ac.pdf
+
+  - title: Cryptanalysis of Higher-Dimensional Module Action via Twisting and Genus Theory
+    venue: MathPQC
+    date: 7 Dec 2026
+    city: Hong Kong
+    country: Hong Kong
+    slides: 2612_mathpqc.pdf
+
   - title: The Principal Ideal Problem for endomorphism rings of superspecial abelian varieties
     venue: ANTS
     date: 6 Jul 2026
